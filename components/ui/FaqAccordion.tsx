@@ -95,11 +95,7 @@ export function FaqAccordion({
               <motion.span
                 aria-hidden="true"
                 className="mt-2 inline-flex h-6 w-6 shrink-0 items-center justify-center text-ink-primary"
-                animate={
-                  shouldReduceMotion
-                    ? { rotate: isOpen ? 45 : 0 }
-                    : { rotate: isOpen ? 45 : 0 }
-                }
+                animate={{ rotate: isOpen ? 45 : 0 }}
                 transition={
                   shouldReduceMotion ? { duration: 0 } : ACCORDION_TRANSITION
                 }
