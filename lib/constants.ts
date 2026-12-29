@@ -29,6 +29,16 @@ export const MEDIA_ASSETS = {
     ctaImage:
       "https://framerusercontent.com/images/iibx30zUTeRV7w6VdKmUGkYgM.webp?width=1024&height=1024",
   },
+  desarrollos: {
+    martell:
+      "https://framerusercontent.com/images/LYL5QNWVc2Gh72QYYGaUbiQGBp4.jpg?width=3840&height=2160",
+    suno:
+      "https://framerusercontent.com/images/N3Y5l1SVSa1KSzE0PxwpBRxMMQ.webp?width=1600&height=900",
+    lakuun:
+      "https://framerusercontent.com/images/64DB9dR7dt6LBs2whEGDVaMQwfg.png?width=3508&height=2480",
+    monarca:
+      "https://framerusercontent.com/images/bM5lojX9UTL3KUJAA1i5NagREfc.webp?width=3840&height=2160",
+  },
 } as const;
 
 /**
@@ -46,13 +56,12 @@ export const REVEAL_CONFIG = {
  * Documented routes that exist vs. routes pending validation/implementation.
  */
 export const ROUTE_STATUS = {
-  implemented: ["/", "/nosotros"],
-  pending: [
+  implemented: [
+    "/",
+    "/nosotros",
     "/desarrollos",
     "/desarrollos/salina",
     "/desarrollos/solha",
-    "/noticias",
-    "/asesores",
-    "/contact",
   ],
+  pending: ["/noticias", "/asesores", "/contact"],
 } as const;

@@ -1,3 +1,4 @@
+import { FooterReveal } from "@/components/animations/FooterReveal";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { WhatsappFloat } from "@/components/layout/WhatsappFloat";
@@ -11,14 +12,16 @@ export default function HomePage() {
   return (
     <>
       <Navbar variant="transparent" />
-      <main>
+      <main className="relative z-10 bg-surface-white">
         <HeroSection />
         <IntroSection />
         <FeaturedProjectsSection />
         <CtaBannerSection />
         <FaqSection />
       </main>
-      <Footer />
+      <FooterReveal>
+        <Footer />
+      </FooterReveal>
       <WhatsappFloat />
     </>
   );

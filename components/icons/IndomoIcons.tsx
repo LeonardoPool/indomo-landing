@@ -210,3 +210,307 @@ export function ProjectorScreenChartIcon({ className }: IconProps) {
     </svg>
   );
 }
+
+/** Feature Icon: Bank / Columns (`#3435108915`). */
+export function BankIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M2.25 9H21.75L12 3L2.25 9Z"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M5.25 9V16.5M9.75 9V16.5M14.25 9V16.5M18.75 9V16.5M3 16.5H21M1.5 19.5H22.5"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+/** Feature Icon: Plant / Two Leaves (`#2542966780`). */
+export function PlantLeavesIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12.988 14.012C9.995 9.023 13.985 4.036 22.465 4.535C22.969 13.014 17.976 17.004 12.988 14.012Z"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M8.294 15.044C10.432 11.482 7.582 7.919 1.525 8.275C1.168 14.332 4.732 17.182 8.294 15.044Z"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M5.25 12L11.25 18M18.75 8.25L13.008 13.992C11.882 15.117 11.25 16.644 11.25 18.235V21"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+/** Feature Icon: Sun Horizon (`#3555290233`). */
+export function SunHorizonIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M1.5 15H22.5M4.5 18.75H19.5M6.188 15C5.566 12.572 6.519 10.014 8.577 8.584C10.635 7.155 13.365 7.155 15.424 8.584C17.482 10.014 18.434 12.572 17.813 15M7.5 3.75L8.25 5.25M2.25 9L3.75 9.75M21.75 9L20.25 9.75M16.5 3.75L15.75 5.25"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+/** Feature Icon: House (`#1695347308`). */
+export function HouseIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M1.5 20.25H22.5M14.25 20.25V14.25H9.75V20.25M3.75 10.94V20.25M20.25 20.25V10.94M2.25 12.439L11.469 3.219C11.61 3.078 11.801 2.999 12 2.999C12.199 2.999 12.39 3.078 12.531 3.219L21.75 12.439"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+/** Feature Icon: Car / Street (`#759501762`). */
+export function CarIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M 0 0 L 21 0" transform="translate(1.5, 10.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 3.75 0 L 3.75 2.25 C 3.75 2.664 3.414 3 3 3 L 0.75 3 C 0.336 3 0 2.664 0 2.25 L 0 0" transform="translate(17.25, 16.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 3.75 0 L 3.75 2.25 C 3.75 2.664 3.414 3 3 3 L 0.75 3 C 0.336 3 0 2.664 0 2.25 L 0 0" transform="translate(3, 16.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 1.5 0" transform="translate(6, 13.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 1.5 0" transform="translate(16.5, 13.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 18 6.75 L 15.198 0.445 C 15.077 0.175 14.809 0 14.513 0 L 3.488 0 C 3.191 0 2.923 0.175 2.802 0.445 L 0 6.75 L 0 12.75 L 18 12.75 Z" transform="translate(3, 3.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** Feature Icon: Globe / Beach (`#977937138`). */
+export function GlobeHemisphereIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M 0 9 C 0 4.029 4.029 0 9 0 C 13.971 0 18 4.029 18 9 C 18 13.971 13.971 18 9 18 C 4.029 18 0 13.971 0 9 Z" transform="translate(3, 3)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 2.543 0 C 4.92 5.957 3.952 12.728 0 17.78" transform="translate(11.326, 3.195)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 3.826 C 5.052 -0.125 11.823 -1.094 17.78 1.284" transform="translate(3.025, 8.848)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 C 2.931 0.84 5.599 2.415 7.752 4.574 C 9.912 6.727 11.486 9.395 12.326 12.326" transform="translate(7.43, 4.244)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** Feature Icon: Tag / Security (`#2381816275`). */
+export function SecurityTagIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M 0 0 L 0 4.5" transform="translate(23.25, 13.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 12.31 0 L 0 12.31" transform="translate(4.94, 3.44)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0.055 13.931 C 0.001 13.985 -0.015 14.065 0.014 14.135 C 0.043 14.205 0.111 14.25 0.187 14.251 L 4.189 14.251 L 7.719 17.781 C 7.859 17.922 8.05 18.001 8.249 18.001 C 8.448 18.001 8.639 17.922 8.78 17.781 L 20.03 6.531 C 20.171 6.391 20.25 6.2 20.25 6.001 C 20.25 5.802 20.171 5.611 20.03 5.47 L 14.78 0.22 C 14.639 0.079 14.448 0 14.249 0 C 14.05 0 13.859 0.079 13.719 0.22 Z" transform="translate(0.751, 1.499)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 2.25 2.25 C 2.391 2.39 2.581 2.469 2.78 2.469 L 7.719 2.469" transform="translate(15.531, 13.281)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** Feature Icon: Park (`#739446849`). */
+export function ParkIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M 0 0 L 8.25 0" transform="translate(3.75, 12.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 19.5 0" transform="translate(2.25, 18.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0 6" transform="translate(5.25, 12.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0 6" transform="translate(10.5, 12.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 8.25 0" transform="translate(3.75, 15.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 3.75 L 0 0" transform="translate(18, 15)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 3 0 L 6 12 L 0 12 Z" transform="translate(15, 3)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 1.875 C 0 0.839 0.839 0 1.875 0 C 2.911 0 3.75 0.839 3.75 1.875 C 3.75 2.911 2.911 3.75 1.875 3.75 C 0.839 3.75 0 2.911 0 1.875 Z" transform="translate(9, 4.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** Feature Icon: Sparkles (`#1529132500`). */
+export function SparklesIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M 5.65 10.849 L 0.485 8.946 C 0.194 8.839 0 8.561 0 8.25 C 0 7.939 0.194 7.661 0.485 7.553 L 5.65 5.65 L 7.553 0.485 C 7.661 0.194 7.939 0 8.25 0 C 8.561 0 8.839 0.194 8.946 0.485 L 10.849 5.65 L 16.014 7.553 C 16.306 7.661 16.5 7.939 16.5 8.25 C 16.5 8.561 16.306 8.839 16.014 8.946 L 10.849 10.849 L 8.946 16.014 C 8.839 16.306 8.561 16.5 8.25 16.5 C 7.939 16.5 7.661 16.306 7.553 16.014 Z" transform="translate(2.25, 5.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0 4.5" transform="translate(16.5, 1.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0 3" transform="translate(21, 6.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 4.5 0" transform="translate(14.25, 3.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 3 0" transform="translate(19.5, 8.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** Feature Icon: Signature (`#56724234`). */
+export function SignatureIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M 0 0 L 19.5 0" transform="translate(2.25, 16.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 18 C 0 18 10.83 0 5.054 0 C 0.757 0 0.711 18.104 9.75 6.768 C 9.75 6.768 10.51 10.465 12.303 10.5 C 13.027 10.514 13.92 9.908 15 8.25 C 15 8.25 15 10.5 19.5 10.5" transform="translate(2.25, 3)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** Feature Icon: Sun (`#3571728642`). */
+export function SunIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M 0 0.75 L 0 0" transform="translate(12, 3)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 5.25 C 0 2.351 2.351 0 5.25 0 C 8.149 0 10.5 2.351 10.5 5.25 C 10.5 8.149 8.149 10.5 5.25 10.5 C 2.351 10.5 0 8.149 0 5.25 Z" transform="translate(6.75, 6.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0.75 0.75 L 0 0" transform="translate(5.25, 5.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0.75 0 L 0 0.75" transform="translate(5.25, 18)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0.75 L 0.75 0" transform="translate(18, 5.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0.75 0.75" transform="translate(18, 18)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0.75 0 L 0 0" transform="translate(3, 12)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0 0.75" transform="translate(12, 20.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0.75 0" transform="translate(20.25, 12)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** Feature Icon: Archive Box (`#3263641278`). */
+export function ArchiveBoxIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M 0.75 15 C 0.336 15 0 14.664 0 14.25 L 0 0.75 C 0 0.336 0.336 0 0.75 0 L 17.25 0 C 17.664 0 18 0.336 18 0.75 L 18 14.25 C 18 14.664 17.664 15 17.25 15 Z" transform="translate(3, 4.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 18 0" transform="translate(3, 7.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 7.5 0 C 7.5 2.071 5.821 3.75 3.75 3.75 C 1.679 3.75 0 2.071 0 0" transform="translate(8.25, 10.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** Feature Icon: Swimming Pool (`#3515371321`). */
+export function PoolIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M 0 0 L 7.5 0" transform="translate(8.25, 5.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 7.5 0" transform="translate(8.25, 8.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 7.5 0" transform="translate(8.25, 11.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0 10.255" transform="translate(8.25, 3)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0 10.433" transform="translate(15.75, 3)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 C 2.25 0 2.25 1.5 4.5 1.5 C 6.75 1.5 6.75 0 9 0 C 11.25 0 11.25 1.5 13.5 1.5 C 15.75 1.5 15.75 0 18 0" transform="translate(3, 15.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 C 2.25 0 2.25 1.5 4.5 1.5 C 6.75 1.5 6.75 0 9 0 C 11.25 0 11.25 1.5 13.5 1.5 C 15.75 1.5 15.75 0 18 0" transform="translate(3, 19.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** Feature Icon: Buildings (`#1743809183`). */
+export function BuildingsIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={cn("h-12 w-12", className)}
+      fill="none"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M 0 0 L 21 0" transform="translate(2.25, 20.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 1.5 0" transform="translate(7.5, 7.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 1.5 0" transform="translate(12, 7.5)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 1.5 0" transform="translate(7.5, 11.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 1.5 0" transform="translate(12, 11.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 5.25 L 0 0 L 4.5 0 L 4.5 5.25" transform="translate(8.25, 15)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0 16.5" transform="translate(4.5, 3.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 16.5 L 0 0" transform="translate(16.5, 3.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 13.5 0" transform="translate(3.75, 3.75)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 12 L 0 0" transform="translate(21, 8.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 5.25 0" transform="translate(16.5, 8.25)" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}

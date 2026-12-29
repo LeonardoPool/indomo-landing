@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { FooterReveal } from "@/components/animations/FooterReveal";
 import { Reveal } from "@/components/animations/Reveal";
 import {
   HandshakeIcon,
@@ -37,7 +38,7 @@ export default function NosotrosPage() {
   return (
     <>
       <Navbar variant="solid" />
-      <main className="pt-20 lg:pt-[118px]">
+      <main className="relative z-10 bg-surface-white pt-20 lg:pt-[118px]">
         {/* 1. Hero */}
         <section
           aria-labelledby="nosotros-hero-heading"
@@ -246,7 +247,9 @@ export default function NosotrosPage() {
           </div>
         </section>
       </main>
-      <Footer />
+      <FooterReveal>
+        <Footer />
+      </FooterReveal>
       <WhatsappFloat />
     </>
   );

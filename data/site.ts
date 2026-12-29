@@ -30,16 +30,17 @@ export const SITE_CONTACT = {
 
 export const NAV_ITEMS: readonly NavItem[] = [
   { label: "Nosotros", href: "/nosotros" },
-  { label: "Desarrollos", href: null, pendingRoute: "/desarrollos" },
-  { label: "Asesores", href: null, pendingRoute: "/asesores" },
-  { label: "Noticias", href: null, pendingRoute: "/noticias" },
+  { label: "Desarrollos", href: "/desarrollos" },
+  { label: "Asesores", href: "/asesores" },
+  { label: "Noticias", href: "/noticias" },
 ];
 
 export const FOOTER_SECTIONS: readonly NavItem[] = [
   { label: "Inicio", href: "/" },
   { label: "Nosotros", href: "/nosotros" },
-  { label: "Desarrollos", href: null, pendingRoute: "/desarrollos" },
-  { label: "Asesores", href: null, pendingRoute: "/asesores" },
+  { label: "Desarrollos", href: "/desarrollos" },
+  { label: "Asesores", href: "/asesores" },
+  { label: "Noticias", href: "/noticias" },
   { label: "Contacto", href: null, pendingRoute: "/contact" },
   { label: "Aviso de privacidad", href: null },
   { label: "Términos y condiciones", href: null },

@@ -90,9 +90,14 @@ export function Navbar({ variant = "transparent" }: NavbarProps) {
           <div className="hidden lg:block">
             <RollingTextButton
               label="Contáctanos"
-              variant={isSolidWhite ? "dark" : "light"}
+              variant="light"
               href={null}
               icon={<PhoneOutlineIcon className="h-5 w-5" />}
+              className={
+                isSolidWhite
+                  ? "border border-black/10 hover:bg-black/[0.03]"
+                  : undefined
+              }
             />
           </div>
 
@@ -171,10 +176,14 @@ export function Navbar({ variant = "transparent" }: NavbarProps) {
           <div className="mt-6">
             <RollingTextButton
               label="Contáctanos"
-              variant={isSolidWhite ? "dark" : "light"}
+              variant="light"
               href={null}
               icon={<PhoneOutlineIcon className="h-5 w-5" />}
-              className="w-full"
+              className={
+                isSolidWhite
+                  ? "w-full border border-black/10 hover:bg-black/[0.03]"
+                  : "w-full"
+              }
             />
           </div>
         </div>

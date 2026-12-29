@@ -58,6 +58,10 @@ export function ProjectCard({ project, className }: ProjectCardProps) {
             </p>
             <p className="type-hero-h1 text-ink-inverse">{project.lotsCount}</p>
           </div>
+        ) : project.ctaLabel ? (
+          <span className="inline-flex shrink-0 items-center rounded-[var(--indomo-radius-control)] bg-surface-white px-5 py-3 text-sm font-medium text-ink-primary transition-colors group-hover:bg-white/90">
+            {project.ctaLabel}
+          </span>
         ) : null}
       </div>
     </article>

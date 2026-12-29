@@ -17,7 +17,7 @@ export function HeroSection() {
   return (
     <section
       aria-label="Presentación principal"
-      className="relative flex min-h-[680px] w-full items-end overflow-hidden bg-surface-black pt-28 pb-16 lg:h-[900px] lg:pb-20"
+      className="relative flex h-[100svh] min-h-[620px] max-h-[900px] w-full items-end overflow-hidden bg-surface-black pt-24 pb-12 sm:pb-14 lg:pt-28 lg:pb-16"
     >
       <video
         ref={videoRef}
